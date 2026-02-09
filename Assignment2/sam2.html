@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: darksalmon;
+        }
+
+        form{
+            width:380px;
+            margin:40px auto;
+            padding:20px;
+            border:2px solid black;
+            border-radius:12px;
+            background:white;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        label{
+
+            width:120px;
+            margin-bottom:12px;
+        }
+
+        textarea,
+        select{
+            width:200px;
+            padding:6px;
+            border:1px solid black;
+            border-radius:10px;
+            font-size:13px;
+        }
+       input{
+        border-radius: 8px;
+       }
+
+        input[type="submit"]{
+            display:block;
+            margin:15px auto 0;
+            padding:6px 16px;
+            font-size:14px;
+            border-radius:10px;
+            border:1px solid black;
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h2>Registration Form</h2>
+
+    <label>First Name :</label>
+    <input type="text" placeholder="Enter your First Name"><br><br>
+
+    <label>Last Name :</label>
+    <input type="text" placeholder="Enter your Last Name"><br><br>
+
+    <label>Email :</label>
+    <input type="email" placeholder="Enter your EmailId"><br><br>
+
+    <label>Skills :</label>
+    <select multiple>
+        <option>Web Development</option>
+        <option>App Development</option>
+        <option>Cyber Security</option>
+        <option>Python</option>
+    </select><br><br>
+
+    <label>Address :</label>
+    <textarea placeholder="Address" rows="5" cols="5"></textarea><br><br>
+
+    <label>Password :</label>
+    <input type="password" placeholder="Password"><br><br>
+
+    <label>Favourite color :</label><br>
+    <input type="radio" name="color"> Red
+    <input type="radio" name="color"> Blue
+    <input type="radio" name="color"> Black<br><br>
+
+    <label>Phone number :</label>
+    <input type="number" placeholder="Enter your Phone number"><br><br>
+
+    <label>Favourite Food :</label><br>
+    <input type="checkbox"> Idli
+    <input type="checkbox"> Dosa
+    <input type="checkbox"> Poori
+    <input type="checkbox"> Noodles<br><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+<style>
+    body {
+    background-color: #eeeeee;
+}
+
+.calculator {
+    margin: 100px auto;
+    border: 2px solid black;
+    background-color: white;
+}
+
+.calculator td {
+    padding: 6px;
+}
+
+input[type="text"] {
+    width: 100%;
+    height: 45px;
+    font-size: 18px;
+    text-align: right;
+    border: 1px solid black;
+}
+
+input[type="button"] {
+    width: 50px;
+    height: 45px;
+    font-size: 16px;
+    background-color: #f2f2f2;
+    border: 1px solid black;
+}
+</style>
+</head>
+<body>
+
+<form>
+<table class="calculator">
+
+    <!-- Display box -->
+    <tr>
+        <td colspan="4">
+            <input type="text" placeholder="0" readonly>
+        </td>
+    </tr>
+
+    <tr>
+        <td><input type="button" value="7"></td>
+        <td><input type="button" value="8"></td>
+        <td><input type="button" value="9"></td>
+        <td><input type="button" value="+"></td>
+    </tr>
+
+    <tr>
+        <td><input type="button" value="4"></td>
+        <td><input type="button" value="5"></td>
+        <td><input type="button" value="6"></td>
+        <td><input type="button" value="-"></td>
+    </tr>
+
+    <tr>
+        <td><input type="button" value="1"></td>
+        <td><input type="button" value="2"></td>
+        <td><input type="button" value="3"></td>
+        <td><input type="button" value="*"></td>
+    </tr>
+
+    <tr>
+        <td><input type="button" value="0"></td>
+        <td><input type="button" value="AC"></td>
+        <td><input type="button" value="="></td>
+        <td><input type="button" value="/"></td>
+    </tr>
+
+</table>
+</form>
+
+</body>
+</html>
